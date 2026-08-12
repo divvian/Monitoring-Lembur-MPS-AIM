@@ -1,0 +1,44 @@
+name: "Pengajuan Lembur Lapangan"
+description: "Form resmi notifikasi dan pemajuan jam lembur"
+title: "[LEMBUR]: "
+labels: ["Pending Approval"]
+body:
+  - type: input
+    id: spv_name
+    attributes:
+      label: "Nama SPV Pengaju"
+      placeholder: "Contoh: Budi Santoso"
+    validations:
+      required: true
+  - type: input
+    id: worker_name
+    attributes:
+      label: "Nama Pekerja / Manpower"
+      placeholder: "Contoh: Agus, Budi, Cipto (3 Orang)"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area Pekerjaan"
+      options:
+        - "Plant Improvement"
+        - "Waste Dump Facility (WDF)"
+        - "Piping & Utilities"
+        - "CWO Infrastructure"
+    validations:
+      required: true
+  - type: textarea
+    id: justification
+    attributes:
+      label: "Justifikasi & Detail Pekerjaan"
+      placeholder: "Tuliskan alasan teknis kenapa harus lembur..."
+    validations:
+      required: true
+  - type: input
+    id: hours
+    attributes:
+      label: "Jam Lembur (Mulai s/d Selesai)"
+      placeholder: "Contoh: 17:00 - 20:00 WITA"
+    validations:
+      required: true
